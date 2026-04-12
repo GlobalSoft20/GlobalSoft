@@ -4,9 +4,9 @@ import SectionHeading from "@/components/SectionHeading";
 
 const team = [
   { name: "Mfitumukiza Amani", role: "CEO", bio: "Visionary leader with 10+ years in tech entrepreneurship and enterprise strategy." },
+  { name: "Iratuzi Hypolite", role: "Chief Operating Officer", bio: "Operations expert ensuring seamless delivery and client satisfaction." },
   { name: "Nuwokwizerwa Jean Romeo", role: "Chief Technology Officer", bio: "Full-stack architect passionate about scalable systems and emerging technologies." },
   { name: "Iranzi Charles", role: "Chief Marketing Officer", bio: "Brand strategist driving GlobalSoft's market presence across East Africa and beyond." },
-  { name: "Iratuzi Hypolite", role: "Chief Operating Officer", bio: "Operations expert ensuring seamless delivery and client satisfaction." },
   { name: "Ishimwe Grace", role: "Lead Developer", bio: "Senior engineer specializing in React, Node.js, and cloud-native applications." },
   { name: "Mugisha Patrick", role: "UI/UX Designer", bio: "Design thinker creating intuitive and beautiful digital experiences." },
   { name: "Uwase Diana", role: "Project Manager", bio: "Agile practitioner ensuring on-time, on-budget project delivery." },
